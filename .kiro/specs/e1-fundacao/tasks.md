@@ -38,30 +38,30 @@ Regras valem para todas as tarefas:
     - Parar para aprovação. Depois, commit `feat(projeto): ... (T01)`.
     - _Requisitos: T01.2, T01.5_
 
-- [ ] 2. T02: Compose com PostgreSQL (branch `feat/T02-compose-postgres`)
-  - [ ] 2.1 Criar `.env.example` e ajustar `.gitignore` e `.gitattributes`
+- [x] 2. T02: Compose com PostgreSQL (branch `feat/T02-compose-postgres`)
+  - [x] 2.1 Criar `.env.example` e ajustar `.gitignore` e `.gitattributes`
     - `.env.example` com `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_OWNER_USER`, `DB_OWNER_PASSWORD`, `DB_APP_USER`, `DB_APP_PASSWORD`, conforme o design.
     - Garantir `.env` no `.gitignore`.
     - Adicionar `*.sh text eol=lf` ao `.gitattributes`.
     - _Requisitos: T02.2_
 
-  - [ ] 2.2 Criar `compose/initdb/01-app-role.sh`
+  - [x] 2.2 Criar `compose/initdb/01-app-role.sh`
     - Script que cria o papel da aplicação com `LOGIN`, `NOSUPERUSER`, `NOCREATEDB`, `NOCREATEROLE` e `NOBYPASSRLS`, usando `DB_APP_USER` e `DB_APP_PASSWORD`.
     - _Requisitos: T02.4_
 
-  - [ ] 2.3 Criar `compose.yaml`
+  - [x] 2.3 Criar `compose.yaml`
     - Serviço `postgres` com imagem oficial em tag de versão maior estável (confirmar a tag no Docker Hub; sem `latest`).
     - Variáveis do dono e do papel da aplicação vindas do `.env`, porta `${DB_PORT}:5432`, volume nomeado `pgdata`, `./compose/initdb` montado somente leitura em `/docker-entrypoint-initdb.d`, e `healthcheck` com `pg_isready`.
     - _Requisitos: T02.1, T02.2, T02.4, T02.5_
 
-  - [ ] 2.4 Validar o Compose e apresentar para aprovação
+  - [x] 2.4 Validar o Compose e apresentar para aprovação
     - Criar o `.env` local a partir do exemplo, rodar `podman compose up -d`, confirmar saúde e o papel da aplicação.
     - Rodar `podman compose down`, subir de novo e confirmar que os dados persistem.
     - Mostrar os resultados reais. Parar para aprovação. Depois, commit `feat(compose): ... (T02)`.
     - _Requisitos: T02.1, T02.5_
 
 - [ ] 3. T03: Flyway e migrations iniciais (branch `feat/T03-flyway-migrations`)
-  - [ ] 3.1 Adicionar dependências e configuração do banco
+  - [-] 3.1 Adicionar dependências e configuração do banco
     - Dependências: `spring-boot-starter-data-jpa`, o starter do Flyway do Boot 4, `flyway-database-postgresql` e `postgresql` (runtime). Confirmar os nomes com `dependency:tree`.
     - `application.properties` conforme o design: `spring.config.import` do `.env`, datasource com o papel da aplicação, Flyway com o dono e placeholder `app_user`, `ddl-auto=validate`, `open-in-view=false`. Sem valor padrão para usuário e senha.
     - _Requisitos: T02.3, T03.1, T03.6_
