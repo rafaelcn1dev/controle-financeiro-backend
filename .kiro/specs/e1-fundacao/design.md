@@ -100,7 +100,7 @@ Dois pontos a confirmar na implementação, antes de escrever código sobre eles
 - Imagem oficial `postgres`, com tag de versão maior estável (confirmar a tag no Docker Hub na implementação; não usar `latest`).
 - `POSTGRES_USER=${DB_OWNER_USER}`, `POSTGRES_PASSWORD=${DB_OWNER_PASSWORD}`, `POSTGRES_DB=${DB_NAME}`. O dono do banco é o usuário criado pela imagem.
 - Variáveis `DB_APP_USER` e `DB_APP_PASSWORD` repassadas ao container para o script de init.
-- Porta `${DB_PORT}:5432` e volume nomeado `pgdata` em `/var/lib/postgresql/data`.
+- Porta `${DB_PORT}:5432` e volume nomeado `pgdata` em `/var/lib/postgresql` (na imagem 18+ o PGDATA é `/var/lib/postgresql/18/docker`; montar em `/data` deixaria os dados em volume anônimo).
 - `./compose/initdb` montado em `/docker-entrypoint-initdb.d` (somente leitura).
 - `healthcheck` com `pg_isready`.
 
