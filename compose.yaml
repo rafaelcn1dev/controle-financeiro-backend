@@ -1,0 +1,31 @@
+name: controle-financeiro
+
+services:
+  postgres:
+    # Major 18 (18.7 em 29/12/2026). Fixa a major para não migrar sozinho para a 19.
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_OWNER_USER:?Defina DB_OWNER_USER no .env}
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?Defina DB_OWNER_PASSWORD no .env}
+      POSTGRES_DB: ${DB_NAME:?Defina DB_NAME no .env}
+      # Usadas só pelo script compose/initdb/01-app-role.sh.
+      DB_APP_USER: ${DB_APP_USER:?Defina DB_APP_USER no .env}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?Defina DB_APP_PASSWORD no .env}
+    ports:
+      - "${DB_PORT:?Defina DB_PORT no .env}:5432"
+    volumes:
+      # Na imagem 18+, o PGDATA é /var/lib/postgresql/18/docker e o VOLUME declarado
+      # é /var/lib/postgresql. Montar em /var/lib/postgresql/data deixaria os dados
+      # em um volume anônimo, perdido ao recriar o container.
+      - pgdata:/var/lib/postgresql
+      - ./compose/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  pgdata:

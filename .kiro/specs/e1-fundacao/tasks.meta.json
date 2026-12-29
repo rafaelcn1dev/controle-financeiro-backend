@@ -55,6 +55,68 @@
         "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
         "timestamp": 1798565869902
       }
+    ],
+    "2.1 Criar `.env.example` e ajustar `.gitignore` e `.gitattributes`": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566589914
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566865458
+      }
+    ],
+    "2.2 Criar `compose/initdb/01-app-role.sh`": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566868222
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566896781
+      }
+    ],
+    "2.3 Criar `compose.yaml`": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566901010
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566945028
+      }
+    ],
+    "2.4 Validar o Compose e apresentar para aprovação": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798566947880
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567259863
+      }
+    ],
+    "2. T02: Compose com PostgreSQL (branch `feat/T02-compose-postgres`)": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567259966
+      }
+    ],
+    "3.1 Adicionar dependências e configuração do banco": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567264895
+      }
     ]
   }
 }
