@@ -7,10 +7,10 @@ inclusion: always
 ## Backend
 
 - `main` tem um commit: `chore: estrutura inicial do projeto (T01)`.
-- A branch `feat/T01-projeto-spring-boot` tem, além dele, os commits `feat(projeto): projeto Spring Boot com pacotes por feature (T01)` e `chore(kiro): steering e spec inicial da E1 (T01)`. Não houve push.
+- A branch `feat/T01-projeto-spring-boot` tem, além dele, o projeto Spring Boot (`feat(projeto): ...`) e os commits do `.kiro/` (`chore(kiro): ...`). Não houve push.
 - Pacote base `com.rafaelcn1dev.controlefinanceiro`, com os subpacotes `auth`, `compra`, `credor`, `grupo`, `lancamento`, `pessoa`, `receita` e `shared`. Cada um só tem `package-info.java`.
 - Existem a classe `ControleFinanceiroBackendApplication` e o teste de contexto.
-- Em `.kiro/specs/e1-fundacao/` há `requirements.md`, `design.md` e `tasks.md`, ainda vazios.
+- Em `.kiro/specs/e1-fundacao/`, `requirements.md` e `design.md` estão preenchidos e cobrem T01 a T05. O `tasks.md` ainda está vazio.
 
 ## Frontend
 
