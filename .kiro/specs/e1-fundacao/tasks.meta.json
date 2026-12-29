@@ -116,6 +116,42 @@
         "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
         "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
         "timestamp": 1798567264895
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567392744
+      }
+    ],
+    "3.2 Criar `V1__tenant_e_usuario.sql`": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567395566
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567420663
+      }
+    ],
+    "3.3 Validar a partida com o banco do Compose": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567421186
+      },
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567643247
+      }
+    ],
+    "3. T03: Flyway e migrations iniciais (branch `feat/T03-flyway-migrations`)": [
+      {
+        "executionId": "aa25e3b4-90e1-4500-9b44-512440a3415a",
+        "chatSessionId": "sess_29093943-c377-48cc-b5c5-03647e4baf41",
+        "timestamp": 1798567643367
       }
     ]
   }

@@ -60,17 +60,17 @@ Regras valem para todas as tarefas:
     - Mostrar os resultados reais. Parar para aprovação. Depois, commit `feat(compose): ... (T02)`.
     - _Requisitos: T02.1, T02.5_
 
-- [ ] 3. T03: Flyway e migrations iniciais (branch `feat/T03-flyway-migrations`)
-  - [-] 3.1 Adicionar dependências e configuração do banco
+- [x] 3. T03: Flyway e migrations iniciais (branch `feat/T03-flyway-migrations`)
+  - [x] 3.1 Adicionar dependências e configuração do banco
     - Dependências: `spring-boot-starter-data-jpa`, o starter do Flyway do Boot 4, `flyway-database-postgresql` e `postgresql` (runtime). Confirmar os nomes com `dependency:tree`.
     - `application.properties` conforme o design: `spring.config.import` do `.env`, datasource com o papel da aplicação, Flyway com o dono e placeholder `app_user`, `ddl-auto=validate`, `open-in-view=false`. Sem valor padrão para usuário e senha.
     - _Requisitos: T02.3, T03.1, T03.6_
 
-  - [ ] 3.2 Criar `V1__tenant_e_usuario.sql`
+  - [x] 3.2 Criar `V1__tenant_e_usuario.sql`
     - Em `src/main/resources/db/migration/`: grants e `ALTER DEFAULT PRIVILEGES` para o papel da aplicação, tabelas `tenant` e `usuario`, constraints `ck_usuario_perfil` e `ck_usuario_tenant_obrigatorio`, índices `uq_usuario_email` (`lower(email)`) e `ix_usuario_tenant`.
     - _Requisitos: T03.2, T03.3, T03.4_
 
-  - [ ] 3.3 Validar a partida com o banco do Compose
+  - [x] 3.3 Validar a partida com o banco do Compose
     - Com `podman compose up -d` ativo, rodar `.\mvnw.cmd spring-boot:run` duas vezes seguidas. Confirmar migration aplicada na primeira, nada aplicado na segunda e Hibernate sem erro.
     - Até o T05, os testes de contexto rodam contra o banco do Compose pelo `.env`. O T05 troca isso pelo Testcontainers.
     - Mostrar os resultados reais. Parar para aprovação. Depois, commit `feat(banco): ... (T03)`.
